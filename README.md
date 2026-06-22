@@ -2,7 +2,7 @@
 
 A JavaScript CLI program that generates a new, randomized absurd motivational message every time you run it. Built as part of the [Codecademy](https://www.codecademy.com/) Full-Stack Engineer career path.
 
-> **Status:** Project structure ready — application code coming in Phase 1 & 2.
+> **Status:** Complete — v1.0.0 released. Run with `node src/message.js`.
 
 ## What This Is
 
@@ -119,7 +119,7 @@ Run the command multiple times — you should see a different message each time.
 - [x] Use Git for version control
 - [x] Run from the command line
 - [x] Develop locally
-- [ ] Output composed of at least three different random data pieces *(implementation pending)*
+- [x] Output composed of at least three different random data pieces
 
 ## Contributing
 
