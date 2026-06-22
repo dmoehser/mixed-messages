@@ -1,0 +1,22 @@
+{
+  "name": "mixed-messages",
+  "version": "0.1.0",
+  "description": "CLI message generator — random absurd motivational messages from multiple word arrays",
+  "main": "src/message.js",
+  "scripts": {
+    "start": "node src/message.js"
+  },
+  "keywords": [
+    "codecademy",
+    "javascript",
+    "cli",
+    "random",
+    "message-generator"
+  ],
+  "author": "Daniel Moehser (https://danielmoehser.dev)",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "dependencies": {}
+}
